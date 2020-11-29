@@ -14,7 +14,7 @@ ___
 * [Framework](https://github.com/seeren-training/Ionic/wiki/01)
 * [Angular](https://github.com/seeren-training/Ionic/wiki/02)
 * [UI Components](https://github.com/seeren-training/Ionic/wiki/03)
-* [Hooks](https://github.com/seeren-training/Ionic/wiki/04)
+* [LifeCycle](https://github.com/seeren-training/Ionic/wiki/04)
 * [Cordova](https://github.com/seeren-training/Ionic/wiki/05)
 * [Modules](https://github.com/seeren-training/Ionic/wiki/06)
 * [Build](https://github.com/seeren-training/Ionic/wiki/07)
