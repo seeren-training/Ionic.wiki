@@ -16,7 +16,7 @@ ___
 * [UI Components](https://github.com/seeren-training/Ionic/wiki/03)
 * [LifeCycle](https://github.com/seeren-training/Ionic/wiki/04)
 * [Cordova](https://github.com/seeren-training/Ionic/wiki/05)
-* [Modules](https://github.com/seeren-training/Ionic/wiki/06)
+* [Plugins](https://github.com/seeren-training/Ionic/wiki/06)
 * [Build](https://github.com/seeren-training/Ionic/wiki/07)
 
 ___
